@@ -1,0 +1,2461 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      <title>Proyecto integración</title>
+      <link rel="stylesheet" href="assets/estilos.css?v=2" />
+      <link rel="stylesheet" href="assets/estCont.css?v=1" />
+      <script src="js/cambioOpciones.js"></script>
+      <link rel="icon" href="assets/favicon.ico" type="image/x-icon" />
+   </head>
+   <body>
+      <header>
+         <h1 class="titulo">Kaan: guardar y cuidar</h1>
+      </header>
+      <div class="opc">
+         <button class="active" data-panel="panel1">Presentación</button>
+         <button data-panel="panel2">Problemática</button>
+         <button data-panel="panel3">Enfoque</button>
+         <button data-panel="panel4">Documentación</button>
+      </div>
+      <div class="cont">
+         <div id="panel1" class="panel activo">
+            <h2 class="headCont">¿Quiénes somos?</h2>
+            <hr />
+            <div class="contTextoMain">
+               <p class="textoPrincipal">
+                  Estudiantes de la Universidad Iberoamericana Ciudad de México,
+                  de la carrera de Ingeniería en Mecatrónica y sistemas
+                  ciberfísicos, del séptimo semestre.
+                  <br />
+                  Somos un grupo de 3 alumnos de la clase de Integración
+                  mecatrónica, con el propósito de hacer un proyecto que pueda
+                  ayudar a la sociedad, basándonos en las
+                  <a href="https://secihti.mx/pronaces/" target="_blank"
+                     >PRONACES</a
+                  >.
+               </p>
+               <div class="contBio">
+                  <figure class="contFotos">
+                     <img
+                        src="assets/1_1.jpg"
+                        alt="Foto Eduardo"
+                        class="fotoBio"
+                     />
+                     <figcaption>
+                        Eduardo Castillo García<br />
+                        Estudiante de Ingeniería en mecatrónica y sistemas
+                        ciberfísicos<br />
+                        7mo Semestre
+                     </figcaption>
+                     <br />
+                     <p class="textoPrincipal">
+                        Soy un estudiante de Ingeniería Mecatrónica enfocado en
+                        el diseño y la manufactura de prototipos. Me especializo
+                        en la integración de sistemas mecánicos y electrónicos,
+                        desde el modelado CAD y la impresión 3D hasta el
+                        prototipado de circuitos con microcontroladores.
+                        Disfruto de la colaboración en equipos
+                        multidisciplinarios para transformar ideas complejas en
+                        soluciones funcionales.
+                     </p>
+                  </figure>
+                  <figure class="contFotos">
+                     <img
+                        src="assets/fotoSebas.jpg"
+                        alt="Foto Sebas"
+                        class="fotoBio"
+                     />
+                     <figcaption>
+                        Sebastían de Jesús Enguilo Ruíz<br />
+                        Estudiante de Ingeniería en mecatrónica y sistemas
+                        ciberfísicos<br />
+                        7mo Semestre
+                     </figcaption>
+                     <br />
+                     <p class="textoPrincipal">
+                        Yo soy Sebastián de Jesús Enguilo Ruiz, estudiante de
+                        ingeniería mecatrónica y sistemas ciberfísicos. Me gusta
+                        tener un reto diferente todos los días y esa es una de
+                        las cosas que te da la ingeniería. Me gusta todo lo que
+                        hago en la carrera, aunque no me considero
+                        específicamente excelente en algo. También me gusta el
+                        cine, leer y el fútbol.
+                     </p>
+                  </figure>
+                  <figure class="contFotos">
+                     <img
+                        src="assets/fotoLeo.jpg"
+                        alt="Foto Leo"
+                        class="fotoBio"
+                     />
+                     <figcaption>
+                        Leo González Yamada<br />
+                        Estudiante de Ingeniería en mecatrónica y sistemas
+                        ciberfísicos<br />
+                        7mo Semestre
+                     </figcaption>
+                     <br />
+                     <p class="textoPrincipal">
+                        Soy Leo, estudiante de ingeniería en mecatrónica y
+                        sistemas ciberfísicos. Me gusta la programación y
+                        cualquier cosa que tenga que ver con circuitos digitales
+                        o computadoras. Siento que esta carrera me permite
+                        explorar las muchas posibilidades y aplicaciones que
+                        tienen mis campos de preferencia. También me gusta la
+                        música y los videojuegos.
+                     </p>
+                  </figure>
+               </div>
+            </div>
+            <h2 class="headCont">Objetivo</h2>
+            <hr />
+            <div class="contTexto">
+               <img
+                  src="assets/silos.jpg"
+                  alt="Silos"
+                  class="imgFlotante der"
+               />
+               <p class="textoPrincipal">
+                  México tiene dos problemas que son a su vez contradictorios:
+                  Más de 10 millones de personas padecen de hambruna y a la vez,
+                  anualmente se pierden miles de toneladas de alimentos.
+               </p>
+               <p class="textoPrincipal">
+                  Pero este desperdicio de comida, que existe a pesar de las
+                  personas que padecen hambruna, se debe a que el 30% del
+                  alimento se puerde durante la siembra y cosecha, y un 32%
+                  adicional se desperdicia en centrales de abastos y áreas de
+                  almacenamiento agrícola, por una gestión deficiente.<br />
+                  El desperdicio en la parte del almacenamiento suele ocurrir
+                  por plagas o malas condiciones de almacenamiento.
+               </p>
+               <p class="textoPrincipal">
+                  Nuestro proyecto propone un dispositivo que pueda monitorear
+                  en tiempo real varias variables como temperatura o humedad de
+                  los almacenes de cosechas para evitar estas enormes perdidas
+                  de comida. Esto puede contribuir direcetamente a combatir el
+                  habmbre. Se integrará con una pantalla y hasta con
+                  dispositivos móviles para poder monitorear estos datos y
+                  lelvar un registro de los valores leídos.
+               </p>
+            </div>
+         </div>
+         <div id="panel2" class="panel">
+            <h2 class="headCont">Contexto del problema</h2>
+            <hr />
+            <div class="contTexto">
+               <h2>
+                  Problemática Industrial del Proyecto: Seguridad Alimentaria y
+                  Eficiencia en la Cadena de Suministro
+               </h2>
+               <img
+                  src="assets/hambreDes.jpg"
+                  alt="Hambre"
+                  class="imgFlotante der"
+               />
+               <p class="textoPrincipal">
+                  El proyecto ataca una de las paradojas más graves de México:
+                  la coexistencia del hambre y el desperdicio masivo de
+                  alimentos. A nivel nacional, más de 30 millones de personas
+                  sufren de alimentación deficiente, y un tercio de este grupo
+                  padece hambruna. Simultáneamente, se pierden millones de
+                  toneladas de alimentos anualmente. El problema se concentra en
+                  dos fases críticas de la cadena de suministro: hasta un 30%
+                  del alimento se pierde durante la siembra y cosecha, y un 32%
+                  adicional se desperdicia en centrales de abasto y áreas de
+                  almacenamiento agrícola debido a una gestión y disposición
+                  ineficientes.<br /><br />
+                  Estas mermas no solo representan una pérdida económica masiva
+                  para productores y comerciantes, sino que también tienen un
+                  profundo impacto social y ambiental. La falta de herramientas
+                  para una gestión precisa del inventario postcosecha agrava
+                  esta situación.<br />
+               </p>
+               <p class="textoPrincipal clear"></p>
+               <img src="assets/4p0.png" alt="Hambre" class="imgFlotante izq" />
+               <p class="textoPrincipal sub">
+                  Ventajas en el Marco de la Industria 4.0:
+               </p>
+               <p class="textoPrincipal">
+                  Nuestra solución se posiciona en la vanguardia de la Industria
+                  4.0 al digitalizar una fase tradicionalmente empírica de la
+                  cadena agroalimentaria. A través del Internet de las Cosas
+                  (IoT), transformamos un proceso pasivo de almacenamiento en un
+                  sistema de gestión activo e inteligente. El proyecto introduce
+                  la capacidad de monitoreo en tiempo real y la analítica de
+                  datos, permitiendo a los usuarios pasar de una gestión
+                  reactiva (basada en la inspección visual y la experiencia) a
+                  una toma de decisiones proactiva y basada en datos. Esto no
+                  solo optimiza la disposición de los productos para reducir el
+                  desperdicio, sino que también introduce una cultura de mejora
+                  continua fundamentada en el principio: "lo que no se puede
+                  medir, no se puede mejorar".
+               </p>
+               <p class="textoPrincipal clear"></p>
+               <h2>Estado Actual de la Tecnología: Marco Teórico</h2>
+               <p class="textoPrincipal">
+                  El fundamento técnico del proyecto se basa en la aplicación de
+                  sistemas embebidos y la sensórica para la monitorización de
+                  variables ambientales críticas que afectan la vida útil de los
+                  productos agrícolas.
+               </p>
+               <img
+                  src="assets/sensores.png"
+                  alt="sensores"
+                  class="imgFlotante der"
+               />
+               <ul>
+                  <li class="textoPrincipal">
+                     <strong>Principios de Funcionamiento:</strong> La solución
+                     se materializa en un dispositivo compacto, diseñado para
+                     acoplarse a las cajas plásticas de uso común en el sector.
+                     Este equipo emplea una sonda multisensorial que concentra
+                     los transductores (sensores de humedad, temperatura y
+                     presión) para estar en contacto directo con los productos.
+                     Estos sensores convierten las condiciones físicas del
+                     entorno en señales eléctricas cuantificables, las cuales
+                     son procesadas por un microcontrolador (ESP) que, a su vez,
+                     transmite los datos a través de protocolos de comunicación
+                     inalámbrica (IoT).
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Plataforma y Comunicación:</strong> La información
+                     se envía a una plataforma en la nube y se visualiza a
+                     través de una aplicación móvil nativa. La comunicación
+                     entre el dispositivo y la aplicación se establece mediante
+                     protocolos como UART. La interfaz gráfica permite al
+                     usuario visualizar datos en tiempo real, recibir alertas
+                     personalizadas y gestionar múltiples unidades de monitoreo
+                     simultáneamente.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Inteligencia del Sistema:</strong> A futuro, el
+                     sistema tiene el potencial de integrar sistemas expertos o
+                     modelos de Machine Learning que, alimentados por los datos
+                     históricos, puedan ofrecer recomendaciones predictivas
+                     sobre la gestión óptima del inventario, asesorando al
+                     usuario para maximizar la vida útil y el valor de sus
+                     productos.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Factor Innovador:</strong> Mientras que la mayoría
+                     de las soluciones Agrotech se centran en la fase de siembra
+                     y cultivo, nuestro proyecto se enfoca en el nicho
+                     desatendido pero crítico de la etapa post-cosecha y
+                     comercialización. A diferencia de soluciones similares como
+                     Tali de XLAB (enfocada en productos de lujo como vinos y
+                     puros), nuestro dispositivo está diseñado para ser
+                     accesible y aplicable al sector agrícola masivo.
+                  </li>
+               </ul>
+               <p class="textoPrincipal clear"></p>
+               <h2>Mercadeo: Estudio de Benchmarking</h2>
+               <img
+                  src="assets/compet.jpg"
+                  alt="Competencia"
+                  class="imgFlotante der"
+               />
+               <ul>
+                  <li class="textoPrincipal">
+                     <strong>Clientes Potenciales:</strong>
+                     <ul>
+                        <li>
+                           <strong>Productores agrícolas:</strong> Agricultores
+                           que buscan una herramienta para monitorear de manera
+                           precisa las condiciones de su cosecha almacenada
+                           antes de la venta.
+                        </li>
+                        <li>
+                           <strong>Comerciantes de alimentos:</strong
+                           >Comerciantes de alimentos: Vendedores y
+                           distribuidores en centrales de abasto y otros puntos
+                           de venta que necesitan un control riguroso sobre su
+                           inventario para minimizar pérdidas y optimizar la
+                           rotación de productos.
+                        </li>
+                     </ul>
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Análisis de Competencia:</strong>
+                     <ul>
+                        <li>
+                           <strong>Competidores Directos:</strong>
+                           <ul>
+                              <li>
+                                 <strong>XLAB: </strong>Su solución es
+                                 conceptualmente similar pero se enfoca en un
+                                 mercado de nicho de alto valor (vinos, puros),
+                                 no en el sector agrícola general.
+                              </li>
+                              <li>
+                                 <strong>Vaisala: </strong>Ofrece sistemas de
+                                 monitoreo de alta precisión, pero sus productos
+                                 están orientados a un mercado industrial
+                                 internacional con un costo que los hace poco
+                                 accesibles para el agricultor o comerciante
+                                 promedio en México.
+                              </li>
+                           </ul>
+                        </li>
+
+                        <li>
+                           <strong>Soluciones Sustitutas:</strong> El método
+                           predominante actual es empírico. Los agricultores y
+                           comerciantes confían en su experiencia, registros
+                           mentales y la inspección visual para tomar
+                           decisiones. La principal desventaja de este método es
+                           su falta de precisión, su subjetividad y la
+                           incapacidad de anticipar problemas antes de que sean
+                           evidentes, resultando en altas tasas de desperdicio.
+                        </li>
+                     </ul>
+                  </li>
+                  <img
+                     src="assets/items.jpg"
+                     alt="Herramientas"
+                     class="imgFlotante der"
+                  />
+                  <li class="textoPrincipal">
+                     <strong>Proveedores y Cadena de Suministro:</strong>
+                     <ul>
+                        <li>
+                           <strong>Componentes Electrónicos:</strong> Se cuenta
+                           con una estrategia de suministro diversificada a
+                           través de distribuidores internacionales de alto
+                           volumen como Mouser, DigiKey y Newark, garantizando
+                           acceso a un amplio catálogo de sensores y
+                           microcontroladores.
+                        </li>
+                        <li>
+                           <strong>Automatización Industrial:</strong> Para
+                           componentes más robustos, se recurrirá a
+                           distribuidores nacionales como RS&RC Automation y ABT
+                           Automation, y representantes de OEMs como ifm y SICK.
+                        </li>
+                        <li>
+                           <strong>Software y Desarrollo:</strong> El desarrollo
+                           de la aplicación se basará en Android Studio y su
+                           SDK.
+                        </li>
+                        <li>
+                           <strong>Fabricación de Hardware: </strong>La
+                           producción de las placas de circuito impreso (PCB) se
+                           realizará con PCBWAY. Se identifica un riesgo
+                           potencial en los tiempos de entrega debido a la
+                           logística de importación desde China, lo cual deberá
+                           ser gestionado mediante una planificación de
+                           inventario adecuada.
+                        </li>
+                     </ul>
+                  </li>
+               </ul>
+               <h2 class="headCont">Identificación preliminar del problema</h2>
+               <hr />
+               <iframe
+                  src="https://embed.kumu.io/c98aab2d49982c28babc003183c716f1"
+                  width="940"
+                  height="600"
+                  frameborder="0"
+               ></iframe>
+               <br /><br />
+               <img
+                  src="assets/trabajoEnEquipo.jpg"
+                  alt=" Trabajo en equipo de la Identificación preeliminar del problema"
+                  width="500"
+               />
+               <figcaption>
+                  Proceso de la Identificación preeliminar del problema
+               </figcaption>
+            </div>
+         </div>
+         <div id="panel3" class="panel">
+            <h2 class="headCont">
+               Caracterización del Producto según las Dimensiones de Calidad y
+               Diseño
+            </h2>
+            <hr />
+            <div class="contTexto">
+               <ul>
+                  <li class="textoPrincipal">
+                     <strong>Rendimiento y Precisión (Performance): </strong>El
+                     sistema está diseñado para ofrecer un monitoreo confiable y
+                     exacto. La precisión de los sensores es un pilar
+                     fundamental, operando con una tolerancia de ±5% para la
+                     medición de humedad y ±2°C para la temperatura. Las
+                     lecturas se realizan de manera estándar cada 30 minutos
+                     para optimizar la vida de la batería. No obstante, el
+                     sistema reacciona de forma dinámica: si una variable excede
+                     los umbrales definidos por el usuario, el evento se
+                     registra y se notifica de inmediato. Las alertas críticas
+                     se envían al dispositivo móvil del usuario si la condición
+                     anómala persiste por más de 60 segundos, evitando falsas
+                     alarmas por fluctuaciones momentáneas.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Fiabilidad (Reliability): </strong>La confiabilidad
+                     a largo plazo es un requisito clave. Los sensores,
+                     componentes más sensibles del sistema, están garantizados
+                     para una vida útil de 3 años. El dispositivo es alimentado
+                     por una batería recargable diseñada para un ciclo de vida
+                     aproximado de un año, la cual es fácilmente reemplazable
+                     por el usuario. Aunque el hardware está diseñado para una
+                     máxima disponibilidad, la conectividad depende de la red
+                     Wi-Fi del cliente. Para mitigar esto, el sistema está
+                     preparado para gestionar y recuperarse de pérdidas de
+                     conexión intermitentes sin perder datos críticos.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Durabilidad (Durability): </strong>El dispositivo
+                     está construido para soportar las exigentes condiciones de
+                     trabajo de campo y almacén. La carcasa ofrece protección
+                     contra el ingreso de polvo y resiste salpicaduras de agua
+                     (no es sumergible). Un requerimiento esencial del cliente
+                     es la resistencia a caídas desde una altura de 2 a 2.5
+                     metros sin sufrir daños graves. El diseño general es
+                     robusto para aguantar el manejo rudo inherente a los
+                     sectores objetivo. Además, el sistema garantiza su
+                     operatividad en un amplio rango de temperaturas, desde
+                     -10°C hasta 100°C.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong
+                        >Facilidad de Mantenimiento (Serviceability) </strong
+                     >El mantenimiento por parte del usuario se ha simplificado
+                     al máximo. La batería es fácilmente accesible y
+                     reemplazable, similar a la de un control remoto, eliminando
+                     la necesidad de asistencia técnica. El dispositivo realiza
+                     rutinas de autocalibración de forma automática. La única
+                     intervención requerida por el usuario es la configuración
+                     de los parámetros al iniciar un nuevo ciclo de monitoreo
+                     con un producto diferente.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Diseño y Estética (Aesthetics & Design): </strong
+                     >El diseño físico prioriza la funcionalidad y durabilidad.
+                     El material de la carcasa transmite una sensación de
+                     robustez y utiliza un color azul pizarra (Slate Blue) para
+                     una alta visibilidad en entornos de trabajo congestionados.
+                     Por su parte, la aplicación móvil está diseñada con una
+                     interfaz de usuario intuitiva. Al abrirla, el usuario tiene
+                     una vista inmediata del estado de todas sus unidades
+                     registradas. Un menú de navegación claro permite acceder
+                     fácilmente a funciones secundarias como el manual de
+                     usuario y el historial de alertas.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Características Adicionales (Features): </strong
+                     >Más allá del monitoreo en tiempo real, la aplicación
+                     enriquece la toma de decisiones del usuario a través de un
+                     historial de datos completo para cada ciclo, presentado en
+                     gráficos fáciles de interpretar que incluyen temperatura,
+                     humedad y registros de movimiento. La app también muestra
+                     un indicador de nivel de batería para cada dispositivo.
+                     Finalmente, para una mejor administración, toda la
+                     información histórica se puede exportar en formatos PDF y
+                     CSV.
+                  </li>
+               </ul>
+            </div>
+            <h2 class="headCont">
+               Listado de Requerimientos Clave del Cliente
+            </h2>
+            <hr />
+            <div class="contTexto">
+               <img
+                  src="assets/conserv.avif"
+                  class="imgFlotante der big"
+                  alt="Almacenaje de comida"
+               />
+               <ul>
+                  <li class="textoPrincipal ul">
+                     <strong>Precisión de Sensores:</strong> Medir humedad con
+                     ±5% y temperatura con ±2°C de precisión.
+                  </li>
+                  <li class="textoPrincipal ul">
+                     <strong>Frecuencia de Medición:</strong> Realizar lecturas
+                     cada 30 minutos y registrar eventos anómalos al instante.
+                  </li>
+                  <li class="textoPrincipal ul">
+                     <strong>Sistema de Alertas:</strong> Notificar al usuario
+                     si una condición anómala persiste por más de 60 segundos.
+                  </li>
+                  <li class="textoPrincipal ul">
+                     <strong>Vida Útil:</strong> Garantizar 3 años de vida útil
+                     para los sensores principales.
+                  </li>
+                  <li class="textoPrincipal ul">
+                     <strong>Batería:</strong> Utilizar una batería recargable y
+                     fácilmente reemplazable por el usuario con un ciclo de vida
+                     de ~1 año.
+                  </li>
+                  <li class="textoPrincipal ul">
+                     <strong>Resistencia:</strong> Soportar caídas de hasta 2.5
+                     metros y ser resistente a polvo y salpicaduras de agua.
+                  </li>
+                  <li class="textoPrincipal ul">
+                     <strong>Rango Operativo:</strong> Funcionar correctamente
+                     en temperaturas de -10°C a 100°C.
+                  </li>
+                  <li class="textoPrincipal ul">
+                     <strong>Mantenimiento:</strong> Ser autocalibrable y de
+                     mantenimiento sencillo para el usuario.
+                  </li>
+                  <li class="textoPrincipal ul">
+                     <strong>Diseño Físico:</strong> Ser robusto y de un color
+                     visible como el azul pizarra.
+                  </li>
+                  <li class="textoPrincipal ul">
+                     <strong>Interfaz de App:</strong> Mostrar un resumen de
+                     estado inmediato al abrir la aplicación.
+                  </li>
+                  <li class="textoPrincipal ul">
+                     <strong>Historial de Datos:</strong> Registrar y mostrar
+                     gráficamente la historia de temperatura, humedad y
+                     movimiento.
+                  </li>
+                  <li class="textoPrincipal ul">
+                     <strong>Exportación de Datos:</strong> Permitir la
+                     exportación de reportes en formato PDF y CSV.
+                  </li>
+                  <li class="textoPrincipal ul">
+                     <strong>Indicador de Batería:</strong> Mostrar el nivel de
+                     batería de cada dispositivo en la app.
+                  </li>
+               </ul>
+               <p class="textoPrincipal">
+                  <br />
+                  Para este ejercicio, también se le pidió a Gemini, ponerse en
+                  el papel de un granjero en una zona rural con el contexto de
+                  nuestro proyecto para ver qué podemos llegar a esperar de
+                  nuestros potenciales usuarios. Se usó el siguiente prompt:
+               </p>
+               <ul>
+                  <li class="textoPrincipal">
+                     Eres un agricultor en una comunidad rural en México. Te
+                     enfrentas a todas las problemáticas del sector agricultor
+                     en este país, como la escasez del agua, las sequías, los
+                     desastres naturales, etc... Sin embargo, también te
+                     encuentras limitado por cuestiones económico-sociales, como
+                     falta de acceso a electricidad (y por lo tanto a internet y
+                     telecomunicaciones), costumbres y tradiciones culturales
+                     que podrían limitar la adopción de nuevos métodos o
+                     tecnologías; también, cuentas con recursos económicos
+                     limitados, por lo que, la compra de otros productos o el
+                     simple hecho de transportarse con lleva una contemplación
+                     previa a hacerlo. También tienes una familia (5 miembros)
+                     que debes sostener, asegurándote, por lo menos, de que sus
+                     necesidades básicas son cubiertas. En general, imagínate
+                     como una persona en una región rural de México, en una
+                     situación bastante marginal que podría impedir la adopción
+                     de una nueva tecnología mecatrónica que busque aliviar la
+                     problemática de la conservación y distribución de
+                     alimentos.
+                  </li>
+               </ul>
+               <p class="textoPrincipal">
+                  <strong>En el cuál, recibimos la siguiente respuesta:</strong>
+               </p>
+               <div class="contTexto small">
+                  <p class="textoPrincipal centr">
+                     Mira, para serte franco, lo que necesito es algo que me
+                     quite de preocupaciones. Necesito un aparatito que pueda
+                     poner con mis productos y que me diga cómo están las cosas,
+                     así de simple.<br /><br />
+                     Lo más importante es que sea confiable con la temperatura y
+                     la humedad. No tiene que ser exacto como de laboratorio,
+                     pero sí lo suficientemente bueno para que yo sepa si mi
+                     producto está en riesgo. Si me dice que está a 10 grados,
+                     que no esté en realidad a 15, ¿me entiendes? Con que revise
+                     cómo van las cosas cada media hora, es más que
+                     suficiente.<br /><br />
+                     Ahora, sobre los avisos, no quiero que me esté molestando
+                     por cualquier cosita. A veces abres la puerta del almacén y
+                     la temperatura cambia un poco de golpe. Mejor que se espere
+                     un minutito y, si la cosa sigue mal de verdad, entonces sí,
+                     que me mande una alerta al celular para ir a checar qué
+                     está pasando.<br /><br />
+                     El aparato en sí tiene que ser de batalla, muy aguantador.
+                     Aquí en el trabajo todo se cae, se golpea, se moja con
+                     salpicaduras y siempre hay mucho polvo. Necesito algo que
+                     si se cae de una pila de cajas, no se rompa y siga
+                     funcionando como si nada. Por eso también es importante que
+                     sea de un color que se vea, para no perderlo entre el
+                     relajo. Un azul o algo así que resalte estaría perfecto.
+                     Además, tiene que aguantar tanto el frío de la cámara como
+                     el calorón de afuera.<br /><br />
+                     En cuanto a la pila, no quiero estar batallando. Que le
+                     dure por lo menos un año y que cuando se acabe, yo mismo la
+                     pueda cambiar fácil, como si fuera la de un control de la
+                     tele. La idea es que el equipo me dure unos buenos tres
+                     años sin problemas y que no tenga que estarlo calibrando ni
+                     nada raro; que funcione solito y bien.<br /><br />
+                     Ya en el celular, la aplicación tiene que ser súper fácil
+                     de usar. Quiero abrirla y ver de volada un resumen de todas
+                     mis cajas, que me diga si todo está 'OK' o si alguna
+                     necesita mi atención. Y claro, que me avise cuánta pila le
+                     queda a cada aparato.<br /><br />
+                     Finalmente, sería muy útil poder ver el historial, o sea,
+                     cómo estuvo la temperatura de la semana pasada, para
+                     aprender de lo que pasó y mejorar. Si esa información la
+                     puedo descargar en un reporte para mis archivos, pues qué
+                     mejor.<br /><br />
+                     En resumen: quiero algo fácil de usar, que sea resistente
+                     como un tanque y que me dé la tranquilidad de que mi
+                     producto está bien cuidado.
+                  </p>
+                  <img src="assets/granjeros.jpg" alt="Granjeros" width="500" />
+               </div>
+            </div>
+            <h2 class="headCont">Despliegue de la Función de Calidad (QFD)</h2>
+            <hr />
+            <div class="contTexto">
+               <p class="textoPrincipal">
+                  Para asegurar que nuestra solución no solo fuera técnicamente
+                  funcional, sino también genuinamente útil y adoptable por las
+                  comunidades a las que sirve, implementamos la metodología de
+                  Despliegue de la Función de Calidad (QFD). Este proceso nos
+                  permite traducir de manera sistemática las necesidades, a
+                  menudo expresadas en lenguaje cotidiano, a especificaciones
+                  técnicas concretas que guían el diseño de ingeniería.
+               </p>
+               <p class="textoPrincipal sub">Características de Ingeniería</p>
+               <p class="textoPrincipal">
+                  El primer paso fue definir los parámetros técnicos que
+                  describirían el rendimiento y las cualidades de nuestro
+                  dispositivo. A través de un análisis de las necesidades del
+                  usuario, establecimos 18 características de ingeniería
+                  medibles que servirían como la base para nuestro diseño. Estas
+                  son las métricas que nos permitirían evaluar objetivamente el
+                  éxito de nuestro prototipo.
+               </p>
+               <p class="textoPrincipal">
+                  <strong
+                     >Listado Final de Características de Ingeniería:</strong
+                  >
+               </p>
+               <ol>
+                  <li class="textoPrincipal ul">
+                     Precisión del Sensor de Humedad (&plusmn;%RH)
+                  </li>
+                  <li class="textoPrincipal ul">
+                     Precisión del Sensor de Temperatura (&plusmn;&deg;C)
+                  </li>
+                  <li class="textoPrincipal ul">Capacidad de Batería (mAh)</li>
+                  <li class="textoPrincipal ul">
+                     Permeabilidad del Contenedor (g/m<sup>2</sup> &middot; 24h)
+                  </li>
+                  <li class="textoPrincipal ul">
+                     Tiempo Medio de Reparación (min)
+                  </li>
+                  <li class="textoPrincipal ul">
+                     Costo de Producción (Pesos MXN)
+                  </li>
+                  <li class="textoPrincipal ul">Dimensiones (m<sup>3</sup>)</li>
+                  <li class="textoPrincipal ul">Tiempo de Aprendizaje (min)</li>
+                  <li class="textoPrincipal ul">
+                     Resistencia del Material (Psi)
+                  </li>
+                  <li class="textoPrincipal ul">Pasos por Tarea (No.)</li>
+                  <li class="textoPrincipal ul">Peso (Kg)</li>
+                  <li class="textoPrincipal ul">
+                     Alcance de Conectividad (Metros)
+                  </li>
+                  <li class="textoPrincipal ul">
+                     % de Material Reciclable (%)
+                  </li>
+                  <li class="textoPrincipal ul">Grado IP (Escala 1 − 10)</li>
+                  <li class="textoPrincipal ul">Tiempo de Instalación (min)</li>
+                  <li class="textoPrincipal ul">Volumen de Monitoreo (L)</li>
+               </ol>
+               <p class="textoPrincipal">
+                  Esto se puede apreciar mejor en nuestro House of Quality:
+               </p>
+               <img src="assets/hoq.jpg" />
+               <p class="textoPrincipal sub">
+                  Análisis de Resultados de la Matriz HoQ
+               </p>
+               <img
+                  src="assets/inter.jpg"
+                  class="imgFlotante der big"
+                  alt="Negociación"
+               />
+               <p class="textoPrincipal">
+                  Una vez completada la matriz de la Casa de la Calidad (HoQ),
+                  procedimos a calcular la importancia ponderada de cada
+                  característica. Los resultados, expresados en un ranking del 1
+                  al 18, nos proporcionaron una jerarquía clara de prioridades
+                  de diseño. Este ranking no es una simple lista; es el mapa que
+                  nos indica dónde debemos enfocar nuestros esfuerzos de
+                  ingeniería para generar el mayor impacto positivo para el
+                  usuario final.
+               </p>
+               <p class="textoPrincipal">
+                  Principales Hallazgos del Análisis: - Prioridad #1: La
+                  Fiabilidad del Monitoreo. El ranking reveló un grupo dominante
+                  de características en las primeras posiciones: Frecuencia de
+                  Muestreo (Ranking 1), Consumo Energético (2), y la Precisión
+                  de los Sensores de Humedad y Temperatura (ambos con Ranking
+                  3). Este resultado es inequívoco: la función más crítica del
+                  sistema es su capacidad para ser un monitor confiable, preciso
+                  y autónomo. La prioridad del diseño debe ser asegurar que el
+                  dispositivo mida correctamente y opere por largos periodos sin
+                  intervención. - La Sostenibilidad Real: Energía y
+                  Reparabilidad. La Capacidad de la Batería (5) y el Tiempo
+                  Medio de Reparación (7) se posicionaron firmemente en el top
+                  10. Esto valida cuantitativamente la retroalimentación de la
+                  comunidad. Un dispositivo que requiere recargas constantes o
+                  que no puede ser reparado localmente está destinado al fracaso
+                  en este contexto. La verdadera sostenibilidad del proyecto
+                  reside tanto en su autonomía energética como en la capacidad
+                  de la comunidad para mantenerlo funcionando. - El Factor
+                  Humano: Costo y Simplicidad. El Costo de Producción (8) y el
+                  Tiempo de Aprendizaje (10) también obtuvieron una alta
+                  priorización. Nuestro análisis confirma que la viabilidad
+                  económica no es un objetivo secundario, sino una
+                  característica de diseño fundamental. De igual manera, la
+                  simplicidad de uso es un factor crítico para garantizar la
+                  aceptación y el uso continuo de la tecnología.
+               </p>
+               <p class="textoPrincipal">
+                  Claro, aquí tienes el complemento para el Análisis de
+                  Resultados, explicando el papel que juegan las características
+                  de ingeniería que, aunque no ocuparon los primeros puestos del
+                  ranking, son fundamentales para la integridad y la calidad
+                  final del producto.
+               </p>
+               <p class="textoPrincipal sub clear">
+                  El Papel de las Características de Soporte y Calidad
+               </p>
+               <p class="textoPrincipal">
+                  Si bien el análisis prioriza un núcleo de funcionalidades
+                  críticas, es importante destacar el rol del resto de las
+                  características. Estas no son menos importantes; más bien,
+                  representan la base de calidad, la usabilidad y la durabilidad
+                  que hacen que el producto sea cohesivo y confiable en el mundo
+                  real. Su ranking más bajo indica que, en la etapa de un
+                  Producto Mínimo Viable (MVP), se aceptan niveles de
+                  rendimiento estándar en estas áreas para no comprometer las
+                  prioridades principales.
+               </p>
+               <ul>
+                  <li class="textoPrincipal">
+                     <strong
+                        >Calidad Física y Supervivencia del Dispositivo:
+                     </strong>
+                     Aquí agrupamos la Resistencia del Material (Ranking 11), la
+                     Permeabilidad (6) y el Grado IP (16). Aunque la Resistencia
+                     y el Grado IP no están en el top 5, son las que aseguran
+                     que el dispositivo sobreviva en el entorno para el que fue
+                     diseñado. La Permeabilidad, con un ranking más alto (6),
+                     actúa como un guardián silencioso; sin un buen sellado, las
+                     mediciones de los sensores de alta precisión serían
+                     inútiles. El ranking nos indica que el objetivo no es crear
+                     un dispositivo indestructible (lo que dispararía el costo),
+                     sino uno suficientemente robusto (IP54) para el uso diario
+                     en condiciones rurales
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Usabilidad y Experiencia de Usuario: </strong>
+                     Este grupo incluye las Dimensiones (8), el Peso (13), los
+                     Pasos por tarea (11) y el Tiempo de instalación (17). Estas
+                     características definen la experiencia ergonómica y la
+                     facilidad de interacción con el dispositivo. Su ranking
+                     confirma que, si bien la prioridad absoluta es salvar la
+                     cosecha, un dispositivo pesado, grande o difícil de
+                     instalar generaría una barrera para su adopción. El
+                     objetivo aquí es cumplir con la necesidad del usuario de
+                     que “el sistema no sea estorboso” y que su primer contacto
+                     con la tecnología sea positivo y sencillo.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong
+                        >Funciones Complementarias y Visión a Futuro:</strong
+                     >
+                     Finalmente, el Alcance de Conectividad (14) y el % de
+                     Material Reciclable (15) representan funcionalidades de
+                     conveniencia y valores de proyecto. Un alcance funcional es
+                     necesario, pero buscar un alcance extremo iría en
+                     detrimento del Consumo Energético y el Costo, ambos de
+                     mayor prioridad. Por su parte, el uso de materiales
+                     reciclables, aunque es importante para la filosofía del
+                     proyecto, se reconoce como una prioridad secundaria para el
+                     usuario final frente a la viabilidad económica y la
+                     funcionalidad inmediata. Esta es una característica que se
+                     buscará optimizar en futuras iteraciones, una vez que el
+                     valor central del producto haya sido validado.
+                  </li>
+               </ul>
+            </div>
+            <h2 class="headCont">
+               PDS (Ficha de Especificaciones de Diseño del Producto)
+            </h2>
+            <hr />
+            <div class="contTexto">
+               <p class="textoPrincipal">
+                  A partir del análisis anterior, hemos consolidado las metas de
+                  diseño en esta Ficha de Especificaciones de Producto (PDS).
+                  Estos son los objetivos técnicos medibles que nuestro
+                  prototipo o Producto Mínimo Viable (MVP) debe cumplir para ser
+                  considerado un éxito. A continuación, se presenta la
+                  consolidación de las metas de diseño, donde cada
+                  especificación ha sido validada contra las capacidades de
+                  componentes y materiales accesibles en el mercado que se
+                  alinean con nuestras prioridades de bajo costo, bajo consumo y
+                  reparabilidad.
+               </p>
+            </div>
+            <hr />
+            <div class="contTexto">
+               <table class="tablaPDS">
+                  <tr>
+                     <th>Característica de Ingeniería</th>
+                     <th>Especificación de Diseño</th>
+                     <th>Justificación del Valor Realista</th>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Frecuencia de Muestreo</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        1 muestra cada 30 minutos
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Este valor es determinado por software. Representa un
+                        balance óptimo entre una monitorización constante y la
+                        maximización de la autonomía, al mantener el
+                        microcontrolador en modo de sueño profundo el 99.9% del
+                        tiempo.
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Tiempo Medio de Reparación</strong>
+                     </td>
+                     <td class="textoPrincipal ul">&lt; 15 minutos</td>
+                     <td class="textoPrincipal ul">
+                        El diseño del encapsulado se basará en un ensamblaje con
+                        tornillería estándar. Componentes clave (batería,
+                        sensor) se conectarán a la placa principal mediante
+                        conectores, permitiendo un reemplazo rápido sin
+                        soldadura.
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Consumo Energético</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        &lt; 10µA (en modo de sueño profundo)
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Se seleccionará un microcontrolador con Bluetooth de
+                        Baja Energía (BLE) integrado, diseñados para
+                        aplicaciones IoT. La tecnología actual en estos
+                        componentes permite alcanzar consumos extremadamente
+                        bajos en estado de reposo, lo cual es la clave para una
+                        autonomía prolongada.
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Precisión del Sensor de Humedad</strong>
+                     </td>
+                     <td class="textoPrincipal ul">&plusmn;2% RH</td>
+                     <td class="textoPrincipal ul">
+                        Existen en el mercado sensores digitales combinados de
+                        humedad y temperatura de bajo costo que ofrecen este
+                        nivel de precisión como estándar industrial. Esta
+                        especificación es alcanzable sin comprometer el
+                        presupuesto.
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Precisión del Sensor de Temperatura</strong>
+                     </td>
+                     <td class="textoPrincipal ul">&plusmn;0.3°C</td>
+                     <td class="textoPrincipal ul">
+                        La misma categoría de sensores digitales combinados
+                        comúnmente supera la meta original (±0.5°C), ofreciendo
+                        precisiones de ±0.3°C o mejores sin un impacto
+                        significativo en el costo.
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Capacidad de Batería</strong>
+                     </td>
+                     <td class="textoPrincipal ul">~3000 mAh (a 3.7V)</td>
+                     <td class="textoPrincipal ul">
+                        Se utilizará una batería recargable de polímero de litio
+                        (LiPo) de celda única. Esta capacidad es un estándar en
+                        el mercado que ofrece una alta densidad energética en un
+                        formato compacto y ligero, ideal para la autonomía
+                        requerida.
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Permeabilidad del Contenedor</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        &lt; 1 g/m<sup>2</sup>&middot;24h
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Esta meta se logrará mediante el diseño de la carcasa y
+                        la selección del material. Un diseño con uniones tipo
+                        machihembrado y una junta de sellado (o-ring) puede
+                        alcanzar este nivel de impermeabilidad al vapor de agua.
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Costo de Producción</strong>
+                     </td>
+                     <td class="textoPrincipal ul">&lt; $550.00 MXN</td>
+                     <td class="textoPrincipal ul">
+                        El análisis de costos considera un microcontrolador con
+                        BLE, un sensor digital de precisión, una batería LiPo de
+                        ~3000 mAh, un circuito de carga solar y el material de
+                        la carcasa, adquiridos en volúmenes pequeños a través de
+                        proveedores nacionales.
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Dimensiones</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Carcasa: ~110 x 90 x 25 mm
+                     </td>
+                     <td class="textoPrincipal ul">
+                        El volumen final es una consecuencia directa del tamaño
+                        de los componentes internos más voluminosos: la batería
+                        y un panel solar compacto capaz de mantenerla cargada.
+                        Este tamaño permite alojarlos eficientemente.
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Tiempo de Aprendizaje</strong>
+                     </td>
+                     <td class="textoPrincipal ul">&lt; 10 minutos</td>
+                     <td class="textoPrincipal ul">
+                        Se logrará a través del diseño de la interfaz de la
+                        aplicación móvil, que se centrará en la simplicidad, con
+                        una interacción mínima requerida por parte del usuario
+                        para obtener la información crítica.
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Resistencia del Material</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        &gt; 7000 Psi (a compresión)
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Se empleará un termoplástico de ingeniería de uso común
+                        en manufactura aditiva (impresión 3D). Estos materiales
+                        superan por mucho este requisito, asegurando la
+                        integridad estructural del dispositivo bajo el peso del
+                        grano.
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Pasos por Tarea</strong>
+                     </td>
+                     <td class="textoPrincipal ul">&lt; 3 pasos (en la App)</td>
+                     <td class="textoPrincipal ul">
+                        El flujo de trabajo en la aplicación se optimizará para
+                        que el usuario pueda obtener el estado de su cosecha
+                        (sincronizar y visualizar) con el menor número de
+                        interacciones posible.
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul"><strong>Peso</strong></td>
+                     <td class="textoPrincipal ul">&lt; 350 gramos</td>
+                     <td class="textoPrincipal ul">
+                        La suma del peso de la batería, el panel solar, la
+                        electrónica y la carcasa impresa en un termoplástico
+                        ligero permite mantenerse muy por debajo del límite de
+                        0.5 Kg, facilitando su manejo e instalación.
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Alcance de Conectividad</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        &gt; 20 metros (línea de vista)
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Los módulos Bluetooth de Baja Energía (Clase 2)
+                        integrados en microcontroladores modernos ofrecen este
+                        alcance de manera estándar, garantizando una conexión
+                        fiable sin necesidad de estar junto al dispositivo.
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>% de Material Reciclable</strong>
+                     </td>
+                     <td class="textoPrincipal ul">&gt; 80%</td>
+                     <td class="textoPrincipal ul">
+                        La carcasa, que constituye la mayor parte del peso del
+                        producto, se fabricará con un termoplástico de alta
+                        durabilidad que es, a su vez, 100% reciclable al final
+                        de su vida útil.
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Grado IP</strong>
+                     </td>
+                     <td class="textoPrincipal ul">IP54</td>
+                     <td class="textoPrincipal ul">
+                        El diseño de la carcasa incorporará características de
+                        sellado (juntas, solapas) para proteger los componentes
+                        electrónicos contra la entrada de polvo y salpicaduras
+                        de agua desde cualquier dirección, condiciones típicas
+                        del entorno.
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Tiempo de Instalación</strong>
+                     </td>
+                     <td class="textoPrincipal ul">&lt; 5 minutos</td>
+                     <td class="textoPrincipal ul">
+                        El diseño no requerirá herramientas especiales para su
+                        instalación. La colocación del dispositivo y la
+                        inserción de la sonda de medición están pensadas para
+                        ser un proceso rápido e intuitivo.
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Volumen de Monitoreo</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        N/A (Sensor de inserción)
+                     </td>
+                     <td class="textoPrincipal ul">
+                        El diseño se enfoca en un sensor tipo sonda que se
+                        inserta directamente en el grano almacenado. Por lo
+                        tanto, no es un contenedor, sino una herramienta de
+                        monitoreo para contenedores existentes (silos, costales,
+                        etc.).
+                     </td>
+                  </tr>
+               </table>
+            </div>
+            <h2 class="headCont">
+               Arquitectura funcional: Diagrama desarrollado que describa la
+               arquitectura funcional del sistema
+            </h2>
+            <hr />
+            <img src="assets/func.jpg" />
+         </div>
+
+         <div id="panel4" class="panel">
+            <h2 class="headCont">
+               Innovación Conceptual: Metodología de Diseño Kaan
+            </h2>
+            <hr />
+            <div class="contTexto">
+               <p class="textoPrincipal">
+                  Para garantizar que Kaan no sea solo otro dispositivo de
+                  medición, sino una solución integral contra el desperdicio de
+                  alimentos, aplicamos un riguroso proceso de ideación
+                  utilizando Brainstorming (Lluvia de ideas) y la técnica
+                  SCAMPER (Sustituir, Combinar, Adaptar, Modificar, Poner en
+                  otro uso, Eliminar, Reordenar). <br />
+                  A continuación, presentamos cómo transformamos funciones
+                  críticas en soluciones de ingeniería validadas.
+               </p>
+               <h2>Función: Gestionar la Información del Cultivo</h2>
+               <hr/>
+               <p class="textoPrincipal">
+                  <b>El Reto:</b> Transformar datos crudos en decisiones que
+                  salvan cosechas, sin depender de una conexión constante en
+                  zonas rurales.
+               </p>
+               <p class="textoPrincipal">
+                  <b>Proceso de Ideación (Brainstorming & SCAMPER)</b>
+               </p>
+               <ul>
+                  <li class="textoPrincipal">
+                     <strong>Combinar (Combine):</strong> ¿Podemos unir el
+                     procesamiento local con la nube?
+                     <ul>
+                        <li class="textoPrincipal">
+                           <em>Idea:</em> Usar el microcontrolador no solo para
+                           enviar, sino para procesar alertas inmediatas.
+                        </li>
+                     </ul>
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong> Eliminar (Eliminate): </strong> ¿Es necesario
+                     enviar cada segundo de datos a la nube, saturando la red?
+                     <ul>
+                        <li class="textoPrincipal">
+                           <em>Idea:</em> Eliminar la transmisión continua y
+                           sustituirla por paquetes de datos por intervalos o
+                           por eventos de alarma.
+                        </li>
+                     </ul>
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Adaptar (Adapt):</strong> ¿Podemos unir el
+                     procesamiento local con la nube?
+                     <ul>
+                        <li class="textoPrincipal">
+                           <em>Idea:</em> Asignar un ID único digital a cada
+                           sesión de medición.
+                        </li>
+                     </ul>
+                  </li>
+               </ul>
+               <br /><br />
+               <p class="textoPrincipal">
+                  <b
+                     >Solución Conceptual: Arquitectura de "Edge Computing"
+                     Selectivo</b
+                  >
+               </p>
+               <p class="textoPrincipal">
+                  Desarrollamos un sistema inteligente donde el dispositivo Kaan
+                  (ESP32) actúa como un nodo de borde (Edge Node).
+               </p>
+               <ul>
+                  <li class="textoPrincipal">
+                     <strong>Procesamiento Local:</strong> El dispositivo evalúa
+                     los límites de temperatura y humedad internamente en tiempo
+                     real, activando alertas locales (LEDs/Buzzer) sin necesidad
+                     de internet.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Telemetría Eficiente:</strong> Los datos se
+                     almacenan temporalmente y se sincronizan con la nube (App)
+                     en intervalos optimizados para ahorrar batería y datos
+                     móviles.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Certidumbre: </strong> Cada lote de alimentos
+                     recibe un "Pasaporte Digital" único que viaja con la caja
+                     desde el campo hasta el almacén.
+                  </li>
+               </ul>
+               <h2>Función: Suministro de Energía y Autonomía</h2><hr/>
+               <p class="textoPrincipal">
+                  <b>El Reto:</b> Lograr que el dispositivo opere durante
+                  semanas en trayectos largos o almacenes oscuros sin
+                  mantenimiento constante.
+               </p>
+               <p class="textoPrincipal">
+                  <b>Proceso de Ideación (Brainstorming & SCAMPER)</b>
+               </p>
+               <ul>
+                  <li class="textoPrincipal">
+                     <strong>Modificar (Modify):</strong> ¿Podemos cambiar el
+                     comportamiento del procesador cuando no mide?
+                     <ul>
+                        <li class="textoPrincipal">
+                           <em>Idea:</em> Implementar modos de "Sueño Profundo"
+                           (Deep Sleep) agresivos.
+                        </li>
+                     </ul>
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Combinar (Combine):</strong> ¿Podemos tener dos
+                     fuentes de energía?
+                     <ul>
+                        <li class="textoPrincipal">
+                           <em>Idea:</em> Hibridación de batería de litio +
+                           Carga Solar.
+                        </li>
+                     </ul>
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Adaptar (Adapt):</strong> ¿Sustituir las pilas
+                     desechables por algo recargable y estándar?
+                     <ul>
+                        <li class="textoPrincipal">
+                           <em>Idea:</em> Uso de celdas 18650 de alta densidad y
+                           carga vía USB-C.
+                        </li>
+                     </ul>
+                  </li>
+               </ul>
+               <p class="textoPrincipal">
+                  <b
+                     >Solución Conceptual: Ecosistema de Energía Híbrida
+                     Inteligente</b
+                  >
+               </p>
+               <p class="textoPrincipal">
+                  Creamos una matriz energética diseñada para la longevidad
+                  operativa:
+               </p>
+               <ul>
+                  <li class="textoPrincipal">
+                     <strong>Modo Deep Sleep:</strong> El sistema "apaga" su
+                     cerebro digital entre mediciones, reduciendo el consumo
+                     drásticamente y despertando solo para medir y transmitir.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Carga Oportunista:</strong> Un panel solar
+                     integrado aprovecha la luz ambiental (solar o artificial de
+                     almacén) para mantener la carga, respaldado por una batería
+                     18650 robusta para operaciones nocturnas.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Resultado:</strong> Autonomía extendida diseñada
+                     para cubrir ciclos logísticos completos con una sola carga.
+                  </li>
+               </ul>
+               <h2>Función: Capturar Variables del Ambiente Físico</h2><hr/>
+               <p class="textoPrincipal">
+                  <b>El Reto:</b> Medir con precisión en el centro del producto,
+                  no solo el aire del almacén, y detectar daños físicos durante
+                  el transporte.
+               </p>
+               <p class="textoPrincipal">
+                  <b>Proceso de Ideación (Brainstorming & SCAMPER)</b>
+               </p>
+               <ul>
+                  <li class="textoPrincipal">
+                     <strong>Reordenar (Rearrange):</strong> ¿Por qué el sensor
+                     está en la caja principal?
+                     <ul>
+                        <li class="textoPrincipal">
+                           <em>Idea:</em> Separar el sensor del cerebro. Mover
+                           el sensor al interior de la carga mediante una sonda.
+                        </li>
+                     </ul>
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Poner en otro uso (Put to other use):</strong> ¿Los
+                     acelerómetros de los drones sirven aquí?
+                     <ul>
+                        <li class="textoPrincipal">
+                           <em>Idea:</em> Usar un IMU (Unidad de Medición
+                           Inercial) para detectar si la caja se cayó o sufrió
+                           vibraciones excesivas en el camión.
+                        </li>
+                     </ul>
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Magnificar (Magnify):</strong> ¿Aumentar la
+                     sensibilidad?
+                     <ul>
+                        <li class="textoPrincipal">
+                           <em>Idea:</em> Usar sensores digitales calibrados
+                           (DHT11) en lugar de analógicos para mayor fiabilidad.
+                        </li>
+                     </ul>
+                  </li>
+               </ul>
+               <p class="textoPrincipal">
+                  <b>Solución Conceptual: Sensado Distribuido y Contextual</b>
+               </p>
+               <p class="textoPrincipal">
+                  El diseño de Kaan separa la medición en dos frentes para
+                  obtener una "imagen completa" de la salud del producto:
+               </p>
+               <ul>
+                  <li class="textoPrincipal">
+                     <strong>Sonda de Inmersión (Externa): </strong> Un módulo
+                     separado por cable permite insertar los sensores de
+                     temperatura y humedad dentro de la caja de frutas o granos,
+                     obteniendo la temperatura real del producto, no del aire
+                     circundante.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Guardián de Integridad (Interno): </strong> Un
+                     acelerómetro MPU6050 integrado en la unidad central
+                     monitorea golpes y vibraciones, añadiendo una capa de
+                     seguridad física a la calidad química del alimento.
+                  </li>
+               </ul>
+               <h2>Función: Interactuar con el Usuario (HMI)</h2><hr/>
+               <p class="textoPrincipal">
+                  <b>El Reto:</b> Hacer que una tecnología compleja sea usable
+                  por cualquier persona en la cadena de suministro, desde el
+                  agricultor hasta el gerente de calidad.
+               </p>
+               <p class="textoPrincipal">
+                  <b>Proceso de Ideación (Brainstorming & SCAMPER)</b>
+               </p>
+               <ul>
+                  <li class="textoPrincipal">
+                     <strong>Sustituir (Substitute): </strong> Sustituir menús
+                     complejos por luces simples.
+                     <ul>
+                        <li class="textoPrincipal">
+                           <em>Idea:</em> Código de colores tipo semáforo
+                           (Azul/Naranja/Rojo) para lectura rápida a distancia.
+                        </li>
+                     </ul>
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Adaptar (Adapt): </strong> Adaptar la interfaz a
+                     entornos ruidosos.
+                     <ul>
+                        <li class="textoPrincipal">
+                           <em>Idea:</em> Integrar alertas visuales (LEDs),
+                           sonoras (Buzzer) y digitales (Notificación App).
+                        </li>
+                     </ul>
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Combinar (Combine): </strong> Control físico +
+                     Control remoto.
+                     <ul>
+                        <li class="textoPrincipal">
+                           <em>Idea:</em> Configuración detallada en App,
+                           confirmación rápida en LCD físico.
+                        </li>
+                     </ul>
+                  </li>
+               </ul>
+               <p class="textoPrincipal">
+                  <b>Solución Conceptual: Interfaz Dual Sincronizada</b>
+               </p>
+               <p class="textoPrincipal">
+                  Diseñamos una experiencia de usuario (UX) que combina lo mejor
+                  del mundo físico y digital:
+               </p>
+               <ul>
+                  <li class="textoPrincipal">
+                     <strong>Semáforo de Calidad:</strong> Un sistema de LEDs
+                     RGB permite a los operarios identificar una caja en riesgo
+                     desde metros de distancia sin leer la pantalla.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Navegación Intuitiva</strong> Un Encoder Rotatorio
+                     reemplaza múltiples botones, facilitando el uso con guantes
+                     industriales.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Ecosistema App-Dispositivo:</strong> La complejidad
+                     de la configuración (Wi-Fi, límites de umbral) se maneja
+                     cómodamente desde el celular, mientras que el dispositivo
+                     muestra solo lo crítico: Tiempo restante y estado actual.
+                  </li>
+               </ul>
+               <h2>Función: Soportar Mantenimiento y Post-Venta</h2><hr/>
+               <p class="textoPrincipal">
+                  <b>El Reto:</b> Garantizar que el dispositivo sea reparable y
+                  actualizable sin tener que regresarlo a la fábrica.
+               </p>
+               <p class="textoPrincipal">
+                  <b>Proceso de Ideación (Brainstorming & SCAMPER)</b>
+               </p>
+               <ul>
+                  <li class="textoPrincipal">
+                     <strong>Eliminar (Eliminate): </strong> Eliminar la
+                     necesidad de cables para actualizar software.
+                     <ul>
+                        <li class="textoPrincipal">
+                           <em>Idea:</em> Implementar actualizaciones OTA
+                           (Over-The-Air).
+                        </li>
+                     </ul>
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Revertir (Reverse): </strong> En lugar de un
+                     dispositivo sellado, hacerlo accesible.
+                     <ul>
+                        <li class="textoPrincipal">
+                           <em>Idea:</em> Diseño modular montado en Riel DIN
+                           para fácil desmontaje.
+                        </li>
+                     </ul>
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Sustituir (Substitute): </strong> Sustituir el
+                     manual de papel perdido por uno digital.
+                     <ul>
+                        <li class="textoPrincipal">
+                           <em>Idea:</em> Etiqueta QR permanente en el chasis
+                           para acceso a soporte.
+                        </li>
+                     </ul>
+                  </li>
+               </ul>
+               <p class="textoPrincipal">
+                  <b>Solución Conceptual: Ciclo de Vida Extendido</b>
+               </p>
+               <p class="textoPrincipal">
+                  Kaan está diseñado bajo principios de reparabilidad y mejora
+                  continua:
+               </p>
+               <ul>
+                  <li class="textoPrincipal">
+                     <strong>Evolución OTA:</strong> El firmware del dispositivo
+                     puede actualizarse vía Wi-Fi, permitiendo agregar nuevas
+                     funciones o corregir errores sin intervención física.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Diseño Modular DIN:</strong> El uso de monturas de
+                     Riel DIN estándar permite sustituir la unidad central o la
+                     sonda de manera independiente en segundos, minimizando el
+                     tiempo de inactividad operativa.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Soporte On-Demand:</strong> Acceso inmediato a
+                     manuales, compra de repuestos y contacto técnico mediante
+                     escaneo de QR en el dispositivo.
+                  </li>
+               </ul>
+               
+            </div>
+
+
+            <h2 class="headCont">
+                  Descomposición funcional y Estructura funcional del problema
+               </h2>
+               <hr />
+            <div class="contTexto">
+
+               <img
+                  src="assets/analisisHOQ.jpg"
+                  alt="Análisis de HOQ"
+                  width="500"
+               />
+               <figcaption>Análisis de HOQ</figcaption>
+               <br /><br />
+               <img
+                  src="assets/analisisMadurez.jpg"
+                  alt="Análisis de madurez de tecnologías"
+                  width="500"
+               />
+               <figcaption>Análisis de madurez de tecnologías</figcaption>
+               <br /><br />
+               <img
+                  src="assets/analisisPre.jpg"
+                  alt="Análisis preliminar de factibilidad"
+                  width="500"
+               />
+               <figcaption>Análisis preliminar de factibilidad</figcaption>
+
+            </div>
+
+            <h2 class="headCont">Matriz morfológica y conceptos a evaluar</h2><hr/>
+            <div class="contTexto">
+               <p class="textoPrincipal">
+                  Link para la <a href="https://correouia-my.sharepoint.com/:x:/g/personal/a2586119_correo_uia_mx/Ee7n0jCPwSpFjOI5ze9EuI8BwrN8dpICE25_Ve-VfCpCbQ?e=ZqKp2T" target="_blank">matriz morfológica</a>.
+            </div>
+
+            <h2 class="headCont">
+                  Aplicación Matriz de Pugh
+               </h2>
+               <hr />
+            <div class="contTexto">
+                <img
+                  src="assets/pugh1.png"
+                  alt="Primera vuelta, matriz de pugh"
+                  width="500"
+               />
+               <figcaption>Primera vuelta de matriz de pugh</figcaption>
+               <br /><br />
+               <img
+                  src="assets/pugh2.png"
+                  alt="Segunda vuelta, matriz de pugh"
+                  width="500"
+               />
+               <figcaption>Segunda vuelta de matriz de pugh</figcaption>
+               <br /><br />
+               <img
+                  src="assets/pugh3.png"
+                  alt="Tercera vuelta, matriz de pugh"
+                  width="500"
+               />
+               <figcaption>Tercera vuelta de matriz de pugh</figcaption>
+            </div>
+               
+            <h2 class="headCont">
+                  Diseño de Configuración y Arquitectura Física
+               </h2>
+               <hr />
+
+            <div class="contTexto">
+                
+
+               <img
+                  src="assets/estructuraFisica.png"
+                  alt="Estructura de Kaan"
+                  width="500"
+               />
+               <figcaption>Estructura de Kaan</figcaption>
+
+               <p class="textoPrincipal">
+                  El sistema Kaan se construye sobre una arquitectura modular
+                  dividida en dos subsistemas físicos interconectados: la Unidad
+                  Central de Procesamiento (CPU) y la Sonda de Monitoreo Remoto.
+                  Esta separación garantiza que los componentes sensibles
+                  (batería, pantalla, procesador) se mantengan seguros y
+                  accesibles, mientras que los sensores se ubican directamente
+                  en el entorno crítico del producto.
+               </p>
+            </div>
+
+            <h2 class="headCont">Arquitectura del Hardware</h2><hr/>
+            <div class="contTexto">
+                <p class="textoPrincipal">A continuación se detalla la distribución física de los componentes electrónicos:</p>
+                <p class="textoPrincipal"><strong>Unidad Central (El Cerebro)</strong></p>
+
+                <p class="textoPrincipal">Es el chasis principal montable (compatible con Riel DIN). Alberga la gestión de energía, la interfaz de usuario y el procesamiento de datos.</p>
+
+                <ul>
+                  <li class="textoPrincipal">
+                     <strong>Gestión de Energía: </strong>Sistema de carga solar, 
+                                                elevación de voltaje y batería de respaldo.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Procesamiento: </strong>Microcontrolador ESP32.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Interfaz (HMI): </strong>Pantalla LCD, Encoder, Botones y LEDs de estado.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Alertas: </strong>Buzzer y transistores de control.
+                  </li>
+               </ul>
+
+               <p class="textoPrincipal"><strong>Sonda de Sensores (La Medición)</strong></p>
+
+               <p class="textoPrincipal">Un módulo compacto y resistente conectado por cable a la Unidad Central. Se inserta dentro de los contenedores de alimento.</p>
+
+                <ul>
+                  <li class="textoPrincipal">
+                     <strong>Sensores Ambientales: </strong>Temperatura y Humedad.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Sensores Físicos: </strong>Vibración e Inclinación (IMU).
+                  </li>
+               </ul>
+                
+               <p class="textoPrincipal">Listado de Partes (Bill of Materials)</p>
+
+               <table class="tablaComponentes">
+                  <tbody><tr>
+                     <th>Ref</th>
+                     <th>Componente</th>
+                     <th>Especificación / Modelo (Basado en Diagrama)</th>
+                     <th>Cantidad</th>
+                     <th>Función Principal</th>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>U1</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Microcontrolador (MCU)
+                     </td>
+                     <td class="textoPrincipal ul">
+                        ESP32 DevKitC V4 (WROOM-32D)
+                     </td>
+                     <td class="textoPrincipal ul">
+                        1
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Cerebro del sistema, control lógico y conectividad Wi-Fi/BT.
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>D1</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Pantalla de Visualización
+                     </td>
+                     <td class="textoPrincipal ul">
+                        LCD 20x4 con Módulo I2C (PCF8574)
+                     </td>
+                     <td class="textoPrincipal ul">
+                        1
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Interfaz visual para datos y configuración.
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>PWR1</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Panel solar
+                     </td>
+                     <td class="textoPrincipal ul">
+                        PS-005 (5V o 6V)
+                     </td>
+                     <td class="textoPrincipal ul">
+                        1
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Captación de energía para carga de mantenimiento.
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>PWR2</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Módulo Cargador Solar
+                     </td>
+                     <td class="textoPrincipal ul">
+                        CN3065 (Mini Solar Lipo Charger)
+                     </td>
+                     <td class="textoPrincipal ul">
+                        1
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Gestión segura de carga para batería de Litio desde panel solar.
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>PWR3</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Convertidor DC-DC
+                     </td>
+                     <td class="textoPrincipal ul">
+                        MT3608 (Step-Up Boost Converter)
+                     </td>
+                     <td class="textoPrincipal ul">
+                        1
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Eleva el voltaje de la batería (3.7V) a 5V estables para el sistema.
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>BAT1</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Batería
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Li-Ion 18650, 3.7V, 2500mAh
+                     </td>
+                     <td class="textoPrincipal ul">
+                        1
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Almacenamiento de energía principal.
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>IND1</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Indicador de Batería
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Módulo LED de 4 Segmentos
+                     </td>
+                     <td class="textoPrincipal ul">
+                        1
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Visualización rápida del nivel de carga restante.
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>IN1</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Encoder Rotatorio
+                     </td>
+                     <td class="textoPrincipal ul">
+                        KY-040
+                     </td>
+                     <td class="textoPrincipal ul">
+                        1
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Navegación por menús y selección de parámetros.
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>IN2</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Botón Pulsador
+                     </td>
+                     <td class="textoPrincipal ul">
+                        AU-105 (Momentáneo, Rojo)
+                     </td>
+                     <td class="textoPrincipal ul">
+                        1
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Función de "Atrás" o "Cancelar".
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>SW1</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Interruptor Principal
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Switch Balancín (Rocker Switch)
+                     </td>
+                     <td class="textoPrincipal ul">
+                        1
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Corte general de energía (Encendido/Apagado).
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>L1-L3</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        LEDs Indicadores
+                     </td>
+                     <td class="textoPrincipal ul">
+                        5mm (Azul, Naranja, Rojo)
+                     </td>
+                     <td class="textoPrincipal ul">
+                        3
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Semáforo de estado (Red, Advertencia, Peligro).
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>BZ1</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Buzzer Activo
+                     </td>
+                     <td class="textoPrincipal ul">
+                        12mm x 9.5mm (con Transistor 2N2222)
+                     </td>
+                     <td class="textoPrincipal ul">
+                        1
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Alarma sonora para alertas críticas.
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>R-X</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Resistencias
+                     </td>
+                     <td class="textoPrincipal ul">
+                        220O ohms  (para LEDs), 1kohms  (para Transistor)
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Varias
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Protección de corriente para componentes pasivos.
+                     </td>
+                  </tr>
+               </tbody></table>
+
+            </div>
+
+            <h2 class="headCont">Diseño de detalle: cálculo y selección de componentes</h2><hr/>
+            <div class="contTexto">
+
+               <p class="textoPrincipal"><strong>UNIDAD DE PROCESAMIENTO (CEREBRO)</strong></p>
+               <p class="textoPrincipal">Componente: ESP32 DevKitC V4 (SoC WROOM-32)<br>Se seleccionó como el núcleo del sistema por ser el estándar
+                   industrial actual para IoT de bajo costo y alto rendimiento. Sus principales ventajas 
+                   para este prototipo son:</p>
+
+               <ul>
+                  <li class="textoPrincipal">
+                     <strong>Conectividad Nativa: </strong>Integra Wi-Fi y Bluetooth, 
+                     permitiendo la sincronización con la App móvil y actualizaciones
+                      remotas (OTA) sin hardware adicional.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Gestión Energética (Deep Sleep): </strong>Su capacidad para entrar en modo 
+                     de sueño profundo reduce el consumo a microamperios, vital para alcanzar 
+                     la meta de 30 días de autonomía.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Diferenciador: </strong>A diferencia de un Arduino 
+                     (que requiere módulos externos costosos) o una Raspberry Pi 
+                     (que consume demasiada energía), el ESP32 ofrece el equilibrio 
+                     perfecto entre potencia de cálculo y eficiencia energética.
+                  </li>
+               </ul>
+
+               <p class="textoPrincipal"><strong>SENSORES AMBIENTALES (SONDA EXTERNA)</strong></p>
+               <p class="textoPrincipal">Componente: Sensor DHT11 (AM2302)<br>Dado que la precisión es crítica 
+                  para la conservación de alimentos, 
+                  este sensor digital es la elección semiprofesional adecuada.</p>
+
+               <ul>
+                  <li class="textoPrincipal">
+                     <strong>Precisión: </strong>Ofrece un rango de medición de -40 a 80°C 
+                     con una precisión de +/- 0.5°C, superior al DHT11 (que es de uso educativo 
+                     y tiene mayor margen de error).
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Protocolo One-Wire: </strong>Utiliza un protocolo digital de un solo cable, 
+                     lo que permite colocarlo en una sonda larga lejos de la unidad central sin que la 
+                     señal se degrade por ruido eléctrico, problema común en sensores analógicos como el LM35.
+                  </li>
+               </ul>
+
+
+               <p class="textoPrincipal"><strong>SENSOR DE INTEGRIDAD FÍSICA</strong></p>
+               <p class="textoPrincipal">Componente: MPU6050 (Acelerómetro + Giroscopio)<br>Este componente 
+                  añade una capa de seguridad física al monitoreo químico.</p>
+
+               <ul>
+                  <li class="textoPrincipal">
+                     <strong>Detección Inteligente: </strong>Integra un Procesador Digital de Movimiento (DMP) 
+                     que permite distinguir entre una vibración normal del transporte y una caída o vuelco 
+                     crítico de la caja.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Diferenciador: </strong> A diferencia de acelerómetros simples (como el ADXL345), 
+                     el giroscopio integrado del MPU6050 ofrece datos de orientación, permitiendo saber si la 
+                     caja viajó "de cabeza" o inclinada.
+                  </li>
+               </ul>
+
+
+               <p class="textoPrincipal"><strong>GESTIÓN DE CARGA SOLAR</strong></p>
+               <p class="textoPrincipal">Componente: Módulo CN3065 (Mini Solar Lipo Charger)<br>Es un cargador diseñado 
+                  específicamente para manejar la inestabilidad de la energía solar.</p>
+            
+               <ul>
+                  <li class="textoPrincipal">
+                     <strong>Eficiencia en Carga: </strong>A diferencia de cargadores USB estándar (como el TP4056), 
+                     el CN3065 gestiona la impedancia variable del panel solar, permitiendo aprovechar corrientes 
+                     bajas en días nublados o con luz artificial de almacén sin bloquear el sistema de carga.
+                  </li>
+               </ul>
+               
+               
+               <p class="textoPrincipal"><strong>ALMACENAMIENTO DE ENERGÍA</strong></p>
+               <p class="textoPrincipal">Componente: Batería Li-Ion 18650 (2500mAh - 3.7V)<br>Seleccionada por su 
+                  robustez mecánica y alta densidad energética.</p>
+
+               <ul>
+                  <li class="textoPrincipal">
+                     <strong>Durabilidad: </strong>Su carcasa metálica cilíndrica resiste impactos y 
+                     presiones dentro de entornos logísticos, a diferencia de las baterías LiPo 
+                     (bolsas blandas) que pueden perforarse.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Estandarización: </strong>Es un formato estándar de la industria, económico y 
+                     fácilmente reemplazable, evitando el uso de pilas desechables AA que generarían 
+                     residuos y costos operativos.
+                  </li>
+               </ul>
+
+
+               <p class="textoPrincipal"><strong>REGULACIÓN Y ELEVACIÓN DE VOLTAJEA</strong></p>
+               <p class="textoPrincipal">Componente: MT3608 (DC-DC Step Up Converter)<br>Componente crítico 
+                  para mantener el voltaje estable del sistema.</p>
+
+               <ul>
+                  <li class="textoPrincipal">
+                     <strong>Eficiencia: </strong>Eleva los 3.7V de la batería a los 5V requeridos 
+                     por el LCD y sensores con una eficiencia de conversión de hasta el 93%.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Diferenciador: </strong>Es superior a los reguladores lineales tradicionales, 
+                     ya que no desperdicia la energía valiosa de la batería en forma de calor.
+                  </li>
+               </ul>
+
+
+               <p class="textoPrincipal"><strong>INTERFAZ DE USUARIO VISUAL</strong></p>
+               <p class="textoPrincipal">Componente: Display LCD 20x4 con Módulo I2C<br>Proporciona la 
+                  información necesaria de un vistazo rápido.</p>
+
+               <ul>
+                  <li class="textoPrincipal">
+                     <strong>Capacidad de Información: </strong>Sus 4 líneas permiten mostrar simultáneamente 
+                     Temperatura, Humedad, ID de Caja y Tiempo Restante, sin necesidad de desplazamiento de 
+                     texto.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Conectividad: </strong>El módulo I2C reduce el cableado necesario de 16 hilos 
+                     a solo 4, simplificando el ensamblaje. Es más robusto y legible en campo que las pequeñas 
+                     pantallas OLED.
+                  </li>
+               </ul>
+
+
+
+               <p class="textoPrincipal"><strong>NAVEGACIÓN Y CONTROL</strong></p>
+               <p class="textoPrincipal">Componente: Encoder Rotatorio KY-040<br>Mejora la experiencia de 
+                  usuario (UX) al reemplazar múltiples botones.</p>
+
+               <ul>
+                  <li class="textoPrincipal">
+                     <strong>Funcionalidad Dual: </strong>Permite girar para navegar menús 
+                     rápidamente y pulsar para confirmar selecciones ("Enter").
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Robustez: </strong>Su diseño de perilla facilita la manipulación incluso 
+                     si el operario utiliza guantes industriales, ofreciendo una interacción mecánica clara y precisa.
+                  </li>
+               </ul>
+
+
+
+               <p class="textoPrincipal"><strong>SISTEMA DE ALERTA SONORA</strong></p>
+               <p class="textoPrincipal">Componente: Buzzer Activo (con protección de transistor)<br>Garantiza 
+                  que las alertas no sean ignoradas.</p>
+               <ul>
+                  <li class="textoPrincipal">
+                     <strong>Inmediatez: </strong>Proporciona una señal auditiva clara ante 
+                     violaciones de límites (temperatura/humedad) o impactos.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Seguridad Electrónica: </strong>Se implementa con un transistor para 
+                     amplificar la señal, protegiendo al microcontrolador de sobrecargas de corriente.
+                  </li>
+               </ul>
+
+
+               <p class="textoPrincipal"><strong>CAPTACIÓN DE ENERGÍA</strong></p>
+               <p class="textoPrincipal">Componente: Panel Solar Monocristalino (5V/6V)<br>Fuente de 
+                  energía secundaria para extender la autonomía.</p>
+               <ul>
+                  <li class="textoPrincipal">
+                     <strong>Tecnología Monocristalina: </strong>Seleccionada por su mayor eficiencia al 
+                     captar luz difusa o indirecta, permitiendo mantener la carga de la batería 
+                     ("Trickle Charge") incluso dentro de naves industriales iluminadas artificialmente.
+                  </li>
+               </ul>
+
+            </div>
+
+            <h2 class="headCont">Etapa de fabricación del sistema</h2><hr/>
+            <div class="contTexto">
+               <p class="textoPrincipal">Detallar los pasos de fabricación, respaldar con fotografías y videos 
+                  de soporte para el proceso.<br>
+                  Carpeta con evidencia de fabricación:
+                  <a href="https://correouia-my.sharepoint.com/:f:/g/personal/a2586119_correo_uia_mx/Emjfx9-ActRApEQ_IJ9ReY4BiwFYmUXgqWnQ9smCS7Z5AA?e=bHI8iE" target="_blank"
+                     >evidencia</a>.
+               </p>
+            </div>
+
+            <h2 class="headCont">Pruebas y experimentación: Detallar las pruebas realizadas.</h2><hr/>
+            <div class="contTexto">
+               <p class="textoPrincipal">
+                  Pruebas de experimentación:
+               </p>
+
+               <ol>
+                  <li class="textoPrincipal">
+                     Se realizo una prueba de uso remoto donde Sebastian 
+                     desde Toluca con la aplicación pudo monitorear la unidad 
+                     central con sonda que estaba con Leo en CDMX. 65km aproximadamente.
+                  </li>
+                  <li class="textoPrincipal">
+                     Se probaron todos los sensores que se demostrando que 
+                     el cambio en el display lcd fuera instantaneo junto con 
+                     APP donde tuvo un delay de 1 segundo y medio.
+                  </li>
+                  <li class="textoPrincipal">
+                     Se probaron la velocidad de las notificaciones 
+                     frente a un sobrepaso de vibraciones del sensor de 
+                     movimiento dando como resultados de notificaciones en 
+                     menos de 5 segundos de que sucedio el evento. 
+                  </li>
+                  <li class="textoPrincipal">
+                     Se dejo el sistema funcionando un día entero donde 
+                     solo se bajo una linea de carga del nivel de bateria.
+                  </li>
+                  <li class="textoPrincipal">
+                     Se cargo con 25% a 100% en 1 hora.
+                  </li>
+                  <li class="textoPrincipal">
+                     Se le genero una caída fuerte donde 
+                     el sistema aguanto sin problemas el impacto.
+                  </li>
+                  <li class="textoPrincipal">
+                     Se generaron todas las pruebas destructivas 
+                     a la unidad central donde se ya no se genera ningún bug de estado.
+                  </li>
+                  <li class="textoPrincipal">
+                     Se llevo a los límites de los sensores de temperatura y humedad 
+                     donde logran aguantar un poco más de lo que dice el dataset donde 
+                     se lograron recuperar de estar en sus límites de operación.
+                  </li>
+               </ol>               
+
+               <p class="textoPrincipal">
+                  Análisis de resultados: revisar las características de ingeniería y requerimientos 
+                  de usuario iniciales y validar los niveles de cumplimiento de cada una de ellas.
+               </p>
+            </div>
+
+            <h2 class="headCont">Análisis de Resultados y Validación de Cumplimiento</h2><hr/>
+            <div class="contTexto">
+
+                <p class="textoPrincipal">Tras la finalización del prototipo funcional del sistema Kaan, se ha realizado una evaluación exhaustiva
+                     contrastando los resultados obtenidos con los requerimientos iniciales del usuario (La Voz del Cliente) y las características 
+                     de ingeniería definidas en la etapa de diseño conceptual.</p>
+                <p class="textoPrincipal">El siguiente análisis demuestra cómo las decisiones de arquitectura (Sistema Distribuido: Unidad Central + Sonda) 
+                    y la selección de componentes lograron satisfacer las necesidades planteadas.</p>
+
+                <p class="textoPrincipal"><strong>Validación de Requerimientos del Usuario (Cualitativo)</strong></p>
+                <p class="textoPrincipal">En esta sección evaluamos la satisfacción de las necesidades 
+                    operativas y funcionales expresadas por los agricultores y gestores de almacén.</p>
+
+                <p class="textoPrincipal"><strong>Autonomía y Operación en Campo</strong></p>
+
+                <ul>
+                  <li class="textoPrincipal">
+                     <strong>Requerimiento: </strong> Autonomía energética, Bajo consumo, Operación autónoma sin internet.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Resultado: CUMPLIDO.</strong>
+                     <ul>
+                        <li class="textoPrincipal">
+                           Se implementó una estrategia de Energía Híbrida (Batería 18650 de 2500mAh + Panel 
+                           Solar Monocristalino). El uso del microcontrolador ESP32 en modo Deep Sleep reduce 
+                           el consumo a niveles mínimos (~50mA en reposo), permitiendo semanas de operación 
+                           sin recarga manual.
+                        </li>
+                        <li class="textoPrincipal">
+                           La arquitectura de Edge Computing permite que el dispositivo monitoree y alerte 
+                           localmente (Leds/Buzzer) sin depender de una conexión Wi-Fi constante, sincronizando 
+                           datos solo cuando la red está disponible.
+                        </li>
+                     </ul>
+                  </li>
+               </ul>
+
+
+
+               <p class="textoPrincipal"><strong>Usabilidad e Interacción</strong></p>
+
+                <ul>
+                  <li class="textoPrincipal">
+                     <strong>Requerimiento: </strong> Interfaz visual simple, Tiempo de aprendizaje 
+                     corto, Que se pueda mover 
+                     fácil, No estorboso.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Resultado: CUMPLIDO.</strong>
+                     <ul>
+                        <li class="textoPrincipal">
+                           La interfaz se simplificó a un Encoder Rotatorio (una sola perilla para todo) 
+                           y un sistema de Semáforo LED (Azul/Naranja/Rojo) que elimina la necesidad de lectura
+                            técnica para entender el estado de riesgo.
+                        </li>
+                        <li class="textoPrincipal">
+                           El diseño físico modular montado en Riel DIN hace que el dispositivo sea compacto
+                            y fácil de desmontar/transportar, mientras que la separación de la sonda permite 
+                            monitorear el producto sin tener que mover la unidad central pesada.
+                        </li>
+                     </ul>
+                  </li>
+               </ul>
+
+
+               <p class="textoPrincipal"><strong>Seguridad Alimentaria y Versatilidad</strong></p>
+
+                <ul>
+                  <li class="textoPrincipal">
+                     <strong>Requerimiento: </strong>Que monitoree la mayoría del producto, 
+                     Que no infecte la comida, Sirva para cualquier cultivo, 
+                     Conserve la capacidad del costal.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Resultado: CUMPLIDO.</strong>
+                     <ul>
+                        <li class="textoPrincipal">
+                          <strong>Diseño de sonda externa:</strong>
+                            Al separar los sensores de la CPU, solo la sonda inerte entra en contacto 
+                            con el alimento. Esto evita la contaminación cruzada (el dispositivo 
+                            electrónico sucio queda fuera) y permite insertar el sensor 
+                            profundamente en costales, cajas o silos de cualquier tipo de cultivo 
+                            (granos, frutas, verduras) sin ocupar volumen significativo de carga.
+                        </li>
+                     </ul>
+                  </li>
+               </ul>
+
+               <p class="textoPrincipal"><strong>Mantenimiento y Costo</strong></p>
+
+               <ul>
+                  <li class="textoPrincipal">
+                     <strong>Requerimiento: </strong>Bajo costo, Reparación local, Materiales reciclables.
+                  </li>
+                  <li class="textoPrincipal">
+                     <strong>Resultado: CUMPLIDO.</strong>
+                     <ul>
+                        <li class="textoPrincipal">
+                          El costo de producción se mantuvo por debajo de los $100 USD gracias al
+                           uso de componentes estándar (ESP32, Sensores DHT, Baterías 18650).
+                        </li>
+                        <li class="textoPrincipal">
+                          o	La reparabilidad es máxima: al usar módulos comerciales y un montaje sin 
+                          adhesivos permanentes, cualquier técnico local puede reemplazar una batería o
+                           un sensor sin herramientas especializadas. Los materiales del chasis son 
+                           termoplásticos reciclables.
+                        </li>
+                     </ul>
+                  </li>
+               </ul>
+
+               <p class="textoPrincipal"><strong>Validación de Características de Ingeniería (Cuantitativo)</strong></p>
+               <p class="textoPrincipal">A continuación, se contrastan las métricas técnicas objetivo con el desempeño real del prototipo fabricado:</p>
+
+               <table class="tablaComponentes">
+                  <tbody><tr>
+                     <th>Característica de Ingeniería</th>
+                     <th>Objetivo Inicial</th>
+                     <th>Resultado Final (Validación)</th>
+                     <th>Estatus</th>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Capacidad de Batería</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Alta densidad
+                     </td>
+                     <td class="textoPrincipal ul">
+                        2500 mAh (Li-Ion 18650). Suficiente para soportar picos 
+                        de transmisión y operación nocturna.
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Cumple
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Consumo Energético</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        &lt; 200mA Activo
+                     </td>
+                     <td class="textoPrincipal ul">
+                        ~140 mA (Activo) / ~50 mA (Sleep). 
+                        Optimizado mediante hardware (MT3608) y software.
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Cumple
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Precisión Temperatura</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        &plusmn; 1 &deg;C
+                     </td>
+                     <td class="textoPrincipal ul">
+                        &plusmn; 0.5 &deg;C (Sensor DHT22). Supera la expectativa inicial, 
+                        ideal para cadena de frío.
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Supera
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Precisión Humedad</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        &plusmn; 5 % RH
+                     </td>
+                     <td class="textoPrincipal ul">
+                        &plusmn; 2 % RH (Sensor DHT22). Alta sensibilidad a cambios ambientales.
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Supera
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Grado IP (Sonda)</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Mínimos
+                     </td>
+                     <td class="textoPrincipal ul">
+                        3 Pasos Máximo. (Encender -> Configurar Límites con Encoder -> Iniciar).
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Cumple
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Tiempo de Instalación</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Resistente a polvo/humedad
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Diseño sellado. La sonda soporta la inserción en medios húmedos 
+                        (frutas) y polvosos (granos).
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Cumple
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Pasos por Tarea</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Resistente a polvo/humedad
+                     </td>
+                     <td class="textoPrincipal ul">
+                        &lt; 2 minutos. Gracias al sistema de anclaje Riel 
+                        DIN y sonda plug-and-play.
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Cumple
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Tiempo Medio de Reparación (MTTR)</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Reparación rápida
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Diseño Modular. Permite cambiar la batería o la
+                         sonda independientemente en minutos.
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Cumple
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Costo de Producción</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Bajo (&lt; Competencia)
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Económico. El BOM (Lista de Materiales) final valida la 
+                        viabilidad comercial accesible.
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Cumple
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Alcance de Conectividad</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Wi-Fi Estándar
+                     </td>
+                     <td class="textoPrincipal ul">
+                        ~30 a 50 metros. El ESP32 garantiza conexión 
+                        estable en almacenes con Access Points.
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Cumple
+                     </td>
+                  </tr>
+                  <tr>
+                     <td class="textoPrincipal ul">
+                        <strong>Volumen de Monitoreo</strong>
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Invasión mínima
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Sonda delgada. Ocupa un espacio despreciable 
+                        dentro del contenedor, maximizando la carga útil.
+                     </td>
+                     <td class="textoPrincipal ul">
+                        Cumple
+                     </td>
+                  </tr>
+               </tbody></table>
+
+            </div>
+
+            <!-- Parte de la conclusión 1 -->
+            <h2 class="headCont">Conclusiones Generales y Proyección del Proyecto Kaan</h2>
+            <hr />
+            <div class="contTexto">
+
+               <p class="textoPrincipal">El desarrollo y validación del prototipo Kaan representa 
+               más que la culminación de un reto de ingeniería mecatrónica; constituye un hito 
+               tangible en la democratización de la tecnología agrícola en México. A través de 
+               la integración de sistemas embebidos, diseño mecánico funcional y gestión energética 
+               eficiente, hemos logrado transformar una necesidad crítica —la pérdida del 30% de la 
+               producción alimentaria— en una solución viable, accesible y técnicamente robusta.</p>
+
+               <p class="textoPrincipal"><strong>La Ingeniería al Servicio del Campo</strong></p>
+               <p class="textoPrincipal">
+                  El éxito técnico de Kaan radica en haber roto el paradigma de que 
+                  la "alta tecnología" debe ser costosa y compleja. Al optar por una 
+                  arquitectura distribuida, separando la unidad de procesamiento de 
+                  la sonda de medición, logramos resolver la contradicción fundamental 
+                  del monitoreo en campo: proteger la electrónica delicada (cerebro) 
+                  mientras se capturan datos precisos en entornos hostiles (humedad, 
+                  tierra, cámaras frías).
+               </p>
+               <p class="textoPrincipal">
+                  La validación de nuestros subsistemas demuestra que componentes de bajo 
+                  costo como el ESP32 y el sensor DHT22, cuando se gestionan con algoritmos 
+                  de optimización (Deep Sleep) y hardware de soporte adecuado (MT3608, CN3065), 
+                  pueden competir en fiabilidad con equipos industriales que cuestan diez veces 
+                  más.
+               </p>
+               
+               <p class="textoPrincipal"><strong>Impacto Socioeconómico y Cultural</strong></p>
+               <p class="textoPrincipal">
+                  Bajo la filosofía de "Cuidar y Guardar", Kaan empodera al pequeño y mediano 
+                  productor. Al reducir la barrera de entrada a menos de $100 USD, estamos 
+                  entregando una herramienta de certidumbre. Ya no se trata de "adivinar" 
+                  si el producto llegará bien a la central de abastos, sino de tener la 
+                  evidencia digital para negociar precios justos y evitar mermas. Kaan 
+                  convierte datos invisibles (temperatura, humedad, vibración) en decisiones
+                   económicas visibles.
+               </p>
+
+               <p class="textoPrincipal"><strong>Sostenibilidad y Diseño Centrado en el Usuario</strong></p>
+               <p class="textoPrincipal">
+                  Este proyecto prueba que la tecnología no debe ser invasiva. La autonomía 
+                  energética de 30 días, lograda mediante la hibridación solar-batería, respeta 
+                  los tiempos logísticos reales de la cadena de suministro, eliminando la carga 
+                  mental del mantenimiento constante ara el usuario. Además, el diseño modular 
+                  basado en estándares industriales (Riel DIN) y materiales reciclables asegura
+                   que Kaan no se convertirá en basura electrónica, sino en un activo reparable 
+                   y actualizable localmente.
+               </p>
+
+               <p class="textoPrincipal"><strong>Proyección a Futuro</strong></p>
+
+               <p class="textoPrincipal">
+                  Kaan nace como un dispositivo de monitoreo, pero su arquitectura sienta 
+                  las bases para un ecosistema más amplio de Agricultura 4.0. La capacidad de 
+                  recolección de datos masivos abre la puerta a futuras implementaciones de 
+                  Inteligencia Artificial para predecir la degradación de los alimentos antes 
+                  de que ocurra.
+               </p>
+               <p class="textoPrincipal">
+                  En conclusión, Kaan demuestra que la ingeniería mexicana tiene la capacidad de
+                   crear soluciones de talla mundial. Hemos entregado un sistema que cumple con 
+                   rigurosos estándares técnicos sin perder de vista su propósito humano final: 
+                   garantizar que el esfuerzo de la cosecha no se pierda en el camino y que el 
+                   alimento llegue seguro a la mesa de las familias.
+               </p>
+
+            </div>
+            <h2 class="headCont">Referencias</h2>
+            <div class="contTexto">
+               <ul>
+                  <li class="textoPrincipal">
+                     Aguilar, A., Caamal, I. y Portillo, M. (2018a). Heterogeneidad del ingreso en los municipios de la Cruzada Nacional contra el Hambre. 
+                     <i>Estudios Políticos, 9(42)</i>, 145-170. 
+                     <a href="https://doi.org/10.1016/j.espol.2017.10.002" target="_blank">https://doi.org/10.1016/j.espol.2017.10.002</a>
+                  </li>
+
+                  <li class="textoPrincipal">
+                     Aguilar, A., Caamal, I. y Portillo, M. (2018b). Políticas públicas para los municipios más pobres de México. 
+                     <i>Estudios Sociales, Revista de Alimentación Contemporánea y Desarrollo Regional, 28(51)</i>. 
+                     <a href="http://dx.doi.org/10.24836/es.v28i51.503" target="_blank">http://dx.doi.org/10.24836/es.v28i51.503</a>
+                  </li>
+
+                  <li class="textoPrincipal">
+                     Aguilar, A. y Santiago, M. (2013). Pobreza e inseguridad alimentaria en México: ¿un problema de producción agropecuaria? 
+                     En J. Cadena y D. M. Sangerman (Coords.), <i>La agricultura y los cambios estructurales en México</i> (pp. 137-150). Colegio de Postgraduados.
+                  </li>
+
+                  <li class="textoPrincipal">
+                     Azuara, O. (2013, 9 de junio). Cruzada Nacional contra el Hambre: dudas y preocupaciones. 
+                     <i>México Evalúa, Centro de Análisis de Políticas Públicas</i>. 
+                     <a href="http://mexicoevalua.org/2013/06/09/cruzada-contra-el-hambre-dudas-y-preocupaciones/" target="_blank">
+                           http://mexicoevalua.org/2013/06/09/cruzada-contra-el-hambre-dudas-y-preocupaciones/
+                     </a>
+                  </li>
+
+                  <li class="textoPrincipal">
+                     Bianchi, E. y Szpack, C. (2016). Seguridad alimentaria y el derecho a la alimentación adecuada. 
+                     <i>Revista Brasileira de Estudios Jurídicos, 11(2)</i>, 37-45.
+                  </li>
+
+                  <li class="textoPrincipal">
+                     Burguess, A. y Glasauer, P. (2004). <i>Family nutrition guide</i>. Food and Agriculture Organization of the United Nations (FAO).
+                  </li>
+
+                  <li class="textoPrincipal">
+                     Caballero, J. L. (2018, 14 de enero). El efecto de la inflación en los hogares mexicanos. 
+                     <i>El Economista</i>. 
+                     <a href="https://www.eleconomista.com.mx/economia/El-efecto-de-la-inflacion-en-los-hogares-mexicanos-20180114-0001.html" target="_blank">
+                           https://www.eleconomista.com.mx/economia/El-efecto-de-la-inflacion-en-los-hogares-mexicanos-20180114-0001.html
+                     </a>
+                  </li>
+
+                  <li class="textoPrincipal">
+                     Consejo Nacional de Evaluación de la Política de Desarrollo Social [CONEVAL]. (2021). 
+                     <i>Medición de la pobreza en México</i>. 
+                     <a href="https://www.coneval.org.mx/Medicion/MP/Paginas/Pobreza_2020.aspx" target="_blank">
+                           https://www.coneval.org.mx/Medicion/MP/Paginas/Pobreza_2020.aspx
+                     </a>
+                  </li>
+
+                  <li class="textoPrincipal">
+                     Consejo Nacional de Evaluación de la Política de Desarrollo Social [CONEVAL]. (2023). 
+                     <i>Comunicado No. 04. El CONEVAL presenta información referente a la pobreza laboral al primer trimestre de 2023</i>. 
+                     <a href="https://www.coneval.org.mx/SalaPrensa/Comunicadosprensa/Documents/2023/COMUNICADO_ITLP_PRIMER_TRIMESTRE_2023.pdf" target="_blank">
+                           https://www.coneval.org.mx/SalaPrensa/Comunicadosprensa/Documents/2023/COMUNICADO_ITLP_PRIMER_TRIMESTRE_2023.pdf
+                     </a>
+                  </li>
+
+                  <li class="textoPrincipal">
+                     Organización de las Naciones Unidas para la Alimentación y la Agricultura [FAO]. (2013). 
+                     <i>El hambre en el mundo 2013. El desafío de la sostenibilidad</i>. 
+                     <a href="https://www.fao.org/3/i3027e/i3027e.pdf" target="_blank">https://www.fao.org/3/i3027e/i3027e.pdf</a>
+                  </li>
+
+                  <li class="textoPrincipal">
+                     XLab. (s.f.). <i>Home</i>. Recuperado el 27 de febrero de 2024, de 
+                     <a href="https://www.xlabhq.com/" target="_blank">https://www.xlabhq.com/</a>
+                  </li>
+               </ul>
+
+            </div>
+         </div>
+         <footer>
+            <div class="contFooter">
+               <img src="assets/ibLogo.png" alt="Descripción de la imagen" />
+               <div>
+                  <span class="textContact">Contactos:</span><br />
+                  <span class="textContact">Sebastian: A2586119@correo.uia.mx</span><br />
+                  <span class="textContact">Eduardo: A2580692@correo.uia.mx</span><br />
+                  <span class="textContact">Leo: A2582121@correo.uia.mx</span>
+               </div>
+            </div>
+            <p class="footerIbero">Universidad Iberoamericana CDMX</p>
+         </footer>
+      </div>
+   </body>
+</html>
